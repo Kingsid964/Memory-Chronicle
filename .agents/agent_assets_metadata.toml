@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "10mP-iW0PyAmvzlxlIOdJ"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-1.png"
+type = "image"
+title = "Late nights in library"
+
+[[generated]]
+id = "WpkVdotthFO_JSIj8-buX"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-2.png"
+type = "image"
+title = "First day jitters"
+
+[[generated]]
+id = "gRibU8enXuRmXPDJrw5zI"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-3.png"
+type = "image"
+title = "That one concert"
+
+[[generated]]
+id = "XCx3d0_MGn9E6wRMfJaUh"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-4.png"
+type = "image"
+title = "Dorm room hangs"
+
+[[generated]]
+id = "FKnNDzMF5cojxr6hlKSh2"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-5.png"
+type = "image"
+title = "Graduation caps"
+
+[[generated]]
+id = "1of8UdIMXcrKrjo4dNUuN"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-6.png"
+type = "image"
+title = "Late night food run"
+
+[[generated]]
+id = "txvcrT-L-pzYXjopRweED"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-7.png"
+type = "image"
+title = "Campus walks"
+
+[[generated]]
+id = "UIABZsEvkn66bgZkXNFmG"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-8.png"
+type = "image"
+title = "Farewell hugs"
+
+[[generated]]
+id = "cxXXgSNNpCumxBVLla5vk"
+uri = "file://artifacts/college-memories/src/assets/images/gallery-9.png"
+type = "image"
+title = "Road trip"
